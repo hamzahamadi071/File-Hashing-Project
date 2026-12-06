@@ -1,0 +1,4 @@
+This is my first File Hashing Project.
+I am using Python to generate SHA256 hashes.
+This project was created for my college assignment.
+This is a new sentence to test file modification.

@@ -1,0 +1,12 @@
+[
+    {
+        "file": "C:\\Users\\hamza\\OneDrive\\Desktop\\File-Hashing-Project\\sample.txt",
+        "algorithm": "sha256",
+        "hash": "5fc59bd0bba497d3fda367a575b3d7cdc584fcf3ac9e679ca2d36f157967d01c"
+    },
+    {
+        "file": "C:\\Users\\hamza\\OneDrive\\Desktop\\File-Hashing-Project\\sample.txt",
+        "algorithm": "sha512",
+        "hash": "2b707a0e1a363d9ac3c30877b2174dc773d81f27ab9525223294f88f6c5df0fe94e430ec385e34870e2125249a51e186367640cb6a8ddeee14a58b8228ca9425"
+    }
+]
